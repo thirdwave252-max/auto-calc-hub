@@ -9,6 +9,10 @@ export const metadata: Metadata = {
     "자동차세 연납 할인 계산, 취등록세·공채 할인, 주행거리별 유류비·연비, 신차·중고차 할부 월 납입금을 무료로 정확하게 계산하세요.",
   verification: {
     google: "kqizGmbZVbHGHwNmWOQdESBWc-haov1avh0w_DsIu38",
+    other: {
+      "naver-site-verification":
+        "274eea79771631f671fbb69b855f22eee125ca27",
+    },
   },
   other: {
     "google-adsense-account": "ca-pub-8058714617281438",
