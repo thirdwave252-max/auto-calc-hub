@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.autocalc24.kr/sitemap.xml
+Sitemap: https://www.autocalc24.kr/sitemap.txt
